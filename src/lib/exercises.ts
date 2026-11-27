@@ -160,6 +160,7 @@ const ROWS: Row[] = [
   ["front-squat", "Front squat", "quads", "barbell", "Elbows high", "Stay upright through the lift"],
   ["hack-squat", "Hack squat", "quads", "machine", "Feet shoulder-width, mid-platform", "Go as deep as you can control"],
   ["pendulum-squat", "Pendulum squat", "quads", "machine", "Back flat on the pad, feet mid-platform", "Sink deep, drive through the whole foot"],
+  ["belt-squat", "Belt squat", "quads", "machine", "Belt around your hips, stand tall with a neutral spine", "Sit straight down, knees track over your toes"],
   ["leg-press", "Leg press", "quads", "machine", "Lower back stays on the pad", "Don't lock your knees at the top"],
   ["smith-squat", "Smith machine squat", "quads", "smith", "Feet slightly in front of the bar", "Control the lowering"],
   ["leg-extension", "Leg extension", "quads", "machine", "Pad just above the ankles", "Squeeze at the top"],
@@ -169,6 +170,7 @@ const ROWS: Row[] = [
   // Hamstrings
   ["romanian-deadlift", "Romanian deadlift", "hamstrings", "barbell", "Soft knees, push your hips back", "Bar stays close to your legs"],
   ["db-romanian-deadlift", "Dumbbell Romanian deadlift", "hamstrings", "dumbbell", "Soft knees, push your hips back", "Dumbbells stay close to your legs"],
+  ["belt-squat-rdl", "RDL via belt squat", "hamstrings", "machine", "Belt around your hips, soft knees", "Push your hips back until you feel a hamstring stretch, then drive them forward"],
   ["lying-leg-curl", "Lying leg curl", "hamstrings", "machine", "Hips pressed into the pad", "Slow on the way down"],
   ["seated-leg-curl", "Seated leg curl", "hamstrings", "machine", "Pad just above the ankles", "Squeeze at the bottom"],
   ["good-morning", "Good morning", "hamstrings", "barbell", "Bar on your upper back", "Hinge until you feel a hamstring stretch"],
@@ -200,6 +202,8 @@ const ROWS: Row[] = [
 /** Built-in exercises with no drawing of their own, shown with a close one's. */
 const ART_OF: Partial<Record<string, string>> = {
   "machine-reverse-v-squat": "hack-squat",
+  "belt-squat": "back-squat",
+  "belt-squat-rdl": "romanian-deadlift",
   "reverse-grip-smith-incline-press": "smith-incline-press",
   "cable-lat-pullover": "straight-arm-pulldown",
   "plate-loaded-chest-press": "machine-chest-press",
@@ -220,6 +224,8 @@ const ALIASES: Partial<Record<string, string>> = {
   "reverse-grip-smith-incline-press": "reverse smith incline press underhand supinated",
   "incline-machine-press": "incline press machine",
   "machine-reverse-v-squat": "reverse v squat vsquat facing in",
+  "belt-squat": "belt squat hip belt machine",
+  "belt-squat-rdl": "rdl romanian deadlift belt squat machine hinge",
   "cable-lat-pullover": "rope pullover lying kneeling",
   "machine-triceps-extension": "triceps extension machine seated",
   "triceps-dip-machine": "seated dip machine",
