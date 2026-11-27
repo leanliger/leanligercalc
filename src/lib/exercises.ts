@@ -102,6 +102,7 @@ const ROWS: Row[] = [
   ["incline-machine-press", "Incline machine chest press", "chest", "machine", "Seat so the handles line up with your upper chest", "Shoulder blades back on the pad, press up and out"],
   ["smith-bench-press", "Smith machine bench press", "chest", "smith", "Set the bench so the bar meets mid-chest", "Shoulder blades pinched, control the lowering"],
   ["smith-incline-press", "Smith machine incline bench press", "chest", "smith", "Set the bench so the bar meets upper chest", "Control the lowering"],
+  ["reverse-grip-smith-incline-press", "Reverse-grip Smith machine incline bench press", "chest", "smith", "Underhand grip, hands just outside shoulder width", "Bar to upper chest, elbows tucked close to your sides"],
   ["cable-fly", "Cable fly", "chest", "cable", "Slight bend in the elbows, fixed throughout", "Squeeze hands together in front of the chest"],
   ["low-to-high-cable-fly", "Low-to-high cable fly", "chest", "cable", "Pulleys at the bottom, soft elbows fixed throughout", "Sweep up and together to about chin height"],
   ["pec-deck", "Pec deck", "chest", "machine", "Elbows level with shoulders", "Pause at the squeeze"],
@@ -199,6 +200,7 @@ const ROWS: Row[] = [
 /** Built-in exercises with no drawing of their own, shown with a close one's. */
 const ART_OF: Partial<Record<string, string>> = {
   "machine-reverse-v-squat": "hack-squat",
+  "reverse-grip-smith-incline-press": "smith-incline-press",
   "cable-lat-pullover": "straight-arm-pulldown",
   "plate-loaded-chest-press": "machine-chest-press",
   "flat-plate-loaded-chest-press": "machine-chest-press",
@@ -215,6 +217,7 @@ const ALIASES: Partial<Record<string, string>> = {
   "chest-supported-row": "chest supported row machine",
   "t-bar-row": "tbar",
   "smith-incline-press": "incline smith press",
+  "reverse-grip-smith-incline-press": "reverse smith incline press underhand supinated",
   "incline-machine-press": "incline press machine",
   "machine-reverse-v-squat": "reverse v squat vsquat facing in",
   "cable-lat-pullover": "rope pullover lying kneeling",
